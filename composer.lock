@@ -3369,15 +3369,15 @@
         },
         {
             "name": "wpackagist-theme/twentyseventeen",
-            "version": "3.8",
+            "version": "4.0",
             "source": {
                 "type": "svn",
                 "url": "https://themes.svn.wordpress.org/twentyseventeen/",
-                "reference": "3.8"
+                "reference": "4.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/theme/twentyseventeen.3.8.zip"
+                "url": "https://downloads.wordpress.org/theme/twentyseventeen.4.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
