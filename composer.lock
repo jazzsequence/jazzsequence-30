@@ -3149,15 +3149,15 @@
         },
         {
             "name": "wpackagist-plugin/autoblue",
-            "version": "0.0.4",
+            "version": "1.0.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/autoblue/",
-                "reference": "tags/0.0.4"
+                "reference": "tags/1.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/autoblue.0.0.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/autoblue.1.0.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
