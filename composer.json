@@ -81,7 +81,7 @@
         "altis/workflow": "*",
         "cmb2/cmb2": "*",
         "composer/installers": "^2.2",
-        "cweagans/composer-patches": "^1.7",
+        "cweagans/composer-patches": "^2.0",
         "humanmade/hm-redirects": "*",
         "humanmade/meta-tags": "*",
         "humanmade/orphan-command": "*",
