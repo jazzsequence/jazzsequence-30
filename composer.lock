@@ -3113,15 +3113,15 @@
         },
         {
             "name": "wpackagist-plugin/altis-accelerate",
-            "version": "3.2.7",
+            "version": "3.5.4",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/altis-accelerate/",
-                "reference": "tags/3.2.7"
+                "reference": "tags/3.5.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/altis-accelerate.3.2.7.zip"
+                "url": "https://downloads.wordpress.org/plugin/altis-accelerate.3.5.4.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
